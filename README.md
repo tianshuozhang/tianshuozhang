@@ -40,11 +40,7 @@
 </tr>
 </table>
 
-## 🔬 Graduate Research & Ongoing Work · 研究生阶段核心研究
-
-> *Most graduate-stage research repositories are currently private and under active development. Below is a high-level overview of what I am working on.*
->
-> *研究生阶段的主要研究工作目前仍在持续推进中（多为私有仓库），以下简要介绍当前正在开展的核心方向：*
+## 🔬 Current Research · 研究生阶段研究方向
 
 | Area · 方向 | Focus & Ongoing Work · 核心内容与在研工作 |
 | --- | --- |
@@ -53,11 +49,7 @@
 | 🕸️ **Graph & Combinatorial Algorithms**<br>图算法与并行划分 | Graph and hypergraph partitioning (classic local search to multilevel and parallel refinement, e.g., `gpart`) for domain decomposition, load balancing, and parallel solver scaling *(private repo)*.<br>面向区域分解、负载均衡与并行求解扩展的图与超图划分算法（从经典局部搜索到多级并行细化，如私有项目 `gpart`）。 |
 | 🧠 **Learning-Augmented Simulation**<br>学习辅助仿真与求解 | Reproducible learning baselines (GNNs for deformable contact) and RL-assisted workflows for simulation and solver preprocessing.<br>软体接触仿真的可复现 GNN 基线，以及强化学习辅助的仿真与求解预处理探索。 |
 
-## 📌 Undergraduate Projects (Recently Organized) · 本科阶段开源项目整理
-
-> *Open-source projects from my undergraduate studies at SJTU, recently cleaned up and reorganized.*
->
-> *以下为本科阶段（上海交通大学）完成、并于近期重新整理发布的开源项目：*
+## 📌 Undergraduate Projects · 本科阶段项目
 
 | Project · 项目 | Description · 简介 | Stack |
 | --- | --- | --- |
@@ -87,8 +79,8 @@
 ## 📊 GitHub Stats · 数据统计
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tianshuozhang&show_icons=true&count_private=true&include_all_commits=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tianshuozhang&layout=compact&hide_border=true&langs_count=8" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tianshuozhang&theme=default" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tianshuozhang&theme=default" />
 </div>
 
 ---
