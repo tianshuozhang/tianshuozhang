@@ -21,7 +21,7 @@
 
 **English**
 
-- 🎓 **PhD student** (2025 – present) in Computer Science and Technology at the **Institute of Computing Technology, Chinese Academy of Sciences (ICT, CAS)**.
+- 🎓 **PhD student** (2025 – present) in Computer Science and Technology at the **Institute of Computing Technology, University of Chinese Academy of Sciences (ICT, UCAS)**.
 - 🎓 **B.Eng.** (2021 – 2025) in Cyberspace Security, **Shanghai Jiao Tong University (SJTU)**.
 - 🔭 **Core Research**: **high-fidelity physics simulation** (deformable bodies, frictional contact, IPC-family & multi-backend solvers), **high-performance numerical solvers** (sparse linear systems, Krylov methods, preconditioning, GPU acceleration), and **parallel graph algorithms** supporting large-scale scientific computing.
 - 🔐 **Earlier Background**: **applied cryptography & privacy-preserving computation** (secure inference, DPF, RSA cryptanalysis), **scientific meshing**, and **systems/algorithms**.
